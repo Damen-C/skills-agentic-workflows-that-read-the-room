@@ -19,6 +19,7 @@ network:
     - copilot
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     draft: false
@@ -29,14 +30,18 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch both
-https://github.blog/latest/ and https://github.blog/changelog/.
+Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch:
+
+- https://github.blog/latest/
+- https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Select recent, verifiable updates from those sources that are useful to developers
-and relevant to the page's existing themes. Keep summaries concise and practical,
-preserve the page's editorial angle and structure, and link every new factual
-update to its source. Do not repeat existing information, invent details, or
-change unrelated content.
+and relevant to the page's existing themes. Treat Awesome Copilot workflows as
+an additional source alongside the GitHub Blog and Changelog. Keep summaries
+concise and practical, preserve the page's editorial angle and structure, and
+link every new factual update to its source. Do not repeat existing information,
+invent details, or change unrelated content.
 
 Edit only `site/content/github-info.md`. If the sources are unavailable or do
 not provide enough evidence, do not guess; report the run as incomplete. If
