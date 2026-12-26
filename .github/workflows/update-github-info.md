@@ -43,6 +43,6 @@ not provide enough evidence, do not guess; report the run as incomplete. If
 there is no meaningful update to make, call `noop` with a brief reason.
 
 When the page has a meaningful change, use the configured `create-pull-request`
-safe output to open one review-ready pull request. Summarize the changes and
+safe output to open a pull request for Mona to review. Summarize the changes and
 their source links in the PR body, ask Mona to review it before publication,
 and do not merge it.
